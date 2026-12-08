@@ -5,7 +5,7 @@
 layout: home
 title: Home
 hero_title: Harnessing Automation in Cybersecurity Reasoning
-hero_intro: We use program analysis, machine learning, and automated reasoning to tackle vulnerability discovery, exploitation, and reverse engineering.
+hero_intro: Our research focuses on vulnerability discovery, exploitability, and reverse engineering, drawing on binary analysis, formal methods, and machine learning.
 featured_research:
   title: Finding security flaws in compiled software
   summary: >-
