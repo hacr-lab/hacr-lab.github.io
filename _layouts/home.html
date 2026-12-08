@@ -2,29 +2,58 @@
 layout: default
 ---
 
-<div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
+<section class="home-hero" aria-labelledby="home-title">
+  <div class="wrapper hero-inner">
+    <div class="hero-copy">
+      <p class="hero-affiliation">Montana State University</p>
+      <h1 id="home-title">{{ page.hero_title | default: page.title | escape }}</h1>
+      <p class="hero-intro">{{ page.hero_intro | escape }}</p>
+      <div class="hero-actions">
+        <a class="hero-action" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
+        <a class="hero-action hero-action--secondary" href="{{ '/papers/' | relative_url }}">Read papers <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="hero-graphic" aria-hidden="true">
+      <img src="{{ '/assets/images/brand/hacr-mark.webp' | relative_url }}" alt="" width="511" height="466">
+    </div>
+  </div>
+</section>
 
-  {{ content }}
-
-  {%- if site.news.size > 0 -%}
-    <h2 class="post-list-heading">{{ page.list_title | default: "News" }}</h2>
-    <ul class="post-list">
-      {%- assign recent_items = site.news | sort: 'date' | reverse -%}
-      {%- for item in recent_items limit:4 -%}
-      <li>
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        <span class="post-meta">{{ item.date | date: date_format }}</span>
-        {% assign processed_text = item.text | markdownify %}
-        <h3>{{ processed_text }}</h3>
-      </li>
-      {%- endfor -%}
-    </ul>
-
-
-    <!-- <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p> -->
-  {%- endif -%}
-
+<div class="wrapper">
+  <div class="home-context">
+    {{ content }}
+  </div>
 </div>
+
+{%- if page.featured_research -%}
+{%- assign feature = page.featured_research -%}
+<section class="wrapper home-feature" aria-labelledby="home-feature-title">
+  <h2 id="home-feature-title">Featured research</h2>
+  <div class="feature-copy">
+    <h3>{{ feature.title | escape }}</h3>
+    <p>{{ feature.summary | escape }}</p>
+    <a href="{{ feature.url | escape }}">{{ feature.link_label | escape }}</a>
+  </div>
+</section>
+{%- endif -%}
+
+{%- if site.news.size > 0 -%}
+<section class="wrapper home-news" aria-labelledby="home-news-title">
+  <h2 id="home-news-title">{{ page.list_title | default: "News" | escape }}</h2>
+  <ul class="news-list">
+    {%- assign recent_items = site.news | sort: 'date' | reverse -%}
+    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+    {%- for item in recent_items limit:4 -%}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: date_format }}</time>
+      <div class="news-item">
+        {%- if item.headline -%}
+        <h3>{{ item.headline | escape }}</h3>
+        {%- endif -%}
+        {{ item.text | markdownify }}
+      </div>
+    </li>
+    {%- endfor -%}
+  </ul>
+</section>
+{%- endif -%}

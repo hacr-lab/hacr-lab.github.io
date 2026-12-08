@@ -1,23 +1,19 @@
 ---
 layout: default
 ---
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-
+<article class="post profile h-entry" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
     <h1 class="post-title p-name" itemprop="name headline">{{ page.name | escape }}</h1>
   </header>
 
-    <p class="wrap-image">
+  <div class="post-content profile-content e-content" itemprop="articleBody">
     {% if page.image %}
-    <img width="300" src="{{ page.image }}" alt="Image of {{page.name}}" class="align-left"/>
+    <img src="{{ page.image | relative_url }}" alt="Portrait of {{ page.name | escape }}" width="300">
     {% endif %}
-    {{ page.bio }}
-    </p>
-
-  <div class="post-content e-content" itemprop="articleBody">
-
+    {% if page.bio and page.bio != empty %}
+    <p>{{ page.bio }}</p>
+    {% endif %}
   </div>
-
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>

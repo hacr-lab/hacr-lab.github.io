@@ -4,9 +4,49 @@
 
 layout: home
 title: Home
+hero_title: Harnessing Automation in Cybersecurity Reasoning
+hero_intro: We use program analysis, machine learning, and automated reasoning to tackle vulnerability discovery, exploitation, and reverse engineering.
+featured_research:
+  title: Finding security flaws in compiled software
+  summary: >-
+    We tested how various program graph representations affect vulnerability detection in compiled software.
+    In our experiments, graphs that captured both code structure and the paths a program can take as it runs performed best.
+  link_label: Read the BAR 2026 paper (PDF)
+  url: https://www.ndss-symposium.org/wp-content/uploads/bar2026-91.pdf
 list_title: News
 ---
 
-The HACR Lab (Harnessing Automation in Cybersecurity Reasoning) is a research lab at Montana State University focused on developing novel techniques in program analysis, machine learning, and automated reasoning to address the inherent complexities in cybersecurity tasks such as vulnerability discovery, exploitation, and reverse engineering.
+<section markdown="1" aria-labelledby="partner-with-us">
 
-In addition to research, HACR Lab members support and participate on the HackerCats CTF team where they practice offensive computer security techniques.
+## Partner with us
+
+We welcome collaborations with industry, government agencies, and other research groups. [Get in touch about partnering](mailto:{{ site.email }}).
+
+</section>
+
+<section markdown="1" aria-labelledby="hackercats-ctf">
+
+## HackerCats CTF
+
+In addition to research, HACR Lab members support and participate on the [HackerCats CTF team](https://hackercats.club) where they practice offensive computer security techniques.
+
+</section>
+
+<section markdown="1" class="home-funding" aria-labelledby="funded-by">
+
+## Funded by
+
+- [DARPA INGOTS](https://www.darpa.mil/research/programs/intelligent-generation-tools-security)
+
+  HACR Lab works on the INGOTS program. See [MSU’s public award announcement](https://dmlab.cs.montana.edu/news/current.html#:~:text=DARPA%20Award) for more information.
+
+- [ARPA-H UPGRADE](https://arpa-h.gov/explore-funding/programs/upgrade)
+
+  HACR Lab participates in [MINDSET](https://arpa-h.gov/explore-funding/awards/3306), a project led by HRL Laboratories to improve automated vulnerability detection and patching for health care systems.
+
+- [IARPA ReSCIND](https://www.iarpa.gov/research-programs/rescind)
+
+  HACR Lab contributed to [CIRCE](https://cra.com/projects/circe/), a project led by Charles River Analytics that studied how attackers’ decision-making biases could inform cyber defenses.
+{: .funding-list role="list"}
+
+</section>
