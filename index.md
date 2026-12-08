@@ -38,15 +38,15 @@ In addition to research, HACR Lab members support and participate on the [Hacker
 
 - [DARPA INGOTS](https://www.darpa.mil/research/programs/intelligent-generation-tools-security)
 
-  HACR Lab works on the INGOTS program. See [MSU’s public award announcement](https://dmlab.cs.montana.edu/news/current.html#:~:text=DARPA%20Award) for more information.
+  We work on the INGOTS program. See [MSU’s public award announcement](https://dmlab.cs.montana.edu/news/current.html#:~:text=DARPA%20Award) for more information.
 
 - [ARPA-H UPGRADE](https://arpa-h.gov/explore-funding/programs/upgrade)
 
-  HACR Lab participates in [MINDSET](https://arpa-h.gov/explore-funding/awards/3306), a project led by HRL Laboratories to improve automated vulnerability detection and patching for health care systems.
+  Our lab participates in [MINDSET](https://arpa-h.gov/explore-funding/awards/3306), a project led by HRL Laboratories to improve automated vulnerability detection and patching for health care systems.
 
 - [IARPA ReSCIND](https://www.iarpa.gov/research-programs/rescind)
 
-  HACR Lab contributed to [CIRCE](https://cra.com/projects/circe/), a project led by Charles River Analytics that studied how attackers’ decision-making biases could inform cyber defenses.
+  As part of the Charles River Analytics–led [CIRCE](https://cra.com/projects/circe/) project, we contributed to research on how attackers’ decision-making biases could inform cyber defenses.
 {: .funding-list role="list"}
 
 </section>
