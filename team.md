@@ -34,6 +34,8 @@ permalink: /team/
 {% if aff_facultys.size > 0 %}
 ### Affiliate
 {% include team-list.md members=aff_facultys %}
+
+Charlie Murphy directs the [FORGE Lab](https://www.cs.montana.edu/users/murphy/forge/), which shares lab space and a weekly seminar with HACR Lab.
 {% endif %}
 
 {% assign facultys = site.team | where: "membership", "faculty" | where: "current", true | sort: 'sort_name' %}
