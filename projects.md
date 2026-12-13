@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Projects
+search_title: Cybersecurity Research Projects | HACR Lab
+description: Explore HACR Lab research at Montana State University in program analysis, formal methods, machine learning, and large language models (LLMs).
 permalink: /projects/
 ---
 

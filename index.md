@@ -4,6 +4,8 @@
 
 layout: home
 title: Home
+search_title: HACR Lab | Cybersecurity Research at Montana State University
+description: HACR Lab at Montana State University develops methods for discovering software vulnerabilities and assessing exploitability through binary analysis and formal methods.
 hero_title: Harnessing Automation in Cybersecurity Reasoning
 hero_intro: Our research focuses on vulnerability discovery, exploitability, and reverse engineering, drawing on binary analysis, formal methods, and machine learning.
 featured_research:

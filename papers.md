@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Papers
+search_title: Cybersecurity Publications | HACR Lab
+description: Browse HACR Lab papers and posters on binary analysis, vulnerability detection, software emulation, and human factors in cybersecurity.
 content_class: publications
 permalink: /papers/
 ---

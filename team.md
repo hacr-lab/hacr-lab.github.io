@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Team
+search_title: Lab Members | HACR Lab
+description: Meet the students, faculty, affiliates, and alumni of HACR Lab, a cybersecurity research lab at Montana State University.
 permalink: /team/
 ---
 
