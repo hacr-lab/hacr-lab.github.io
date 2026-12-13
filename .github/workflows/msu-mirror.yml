@@ -1,0 +1,41 @@
+name: Publish MSU mirror archive
+
+'on':
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: msu-mirror
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - name: Build mirror archive
+        run: sh _deploy/build-msu-archive.sh "$RUNNER_TEMP/hacr-msu.tar.gz"
+      - name: Publish mirror release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)
+          if [ "$main_sha" != "$GITHUB_SHA" ]; then
+            echo 'A newer main commit is available. Skipping release.'
+            exit 0
+          fi
+          gh release create "msu-mirror-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" \
+            "$RUNNER_TEMP/hacr-msu.tar.gz" --target "$GITHUB_SHA" --latest \
+            --title 'MSU mirror archive' --notes "Static site built from $GITHUB_SHA."
