@@ -4,7 +4,7 @@ title: Alexander Gaidis
 name: Alexander Gaidis
 sort_name: Gaidis, Alexander
 image: /assets/images/people/alexander_gaidis.jpg
-membership: affiliate_student
+membership: affiliate
 current: true
 ---
 

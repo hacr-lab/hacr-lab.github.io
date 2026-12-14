@@ -50,7 +50,6 @@ member_types:
   - undergrad_student
   - faculty
   - affiliate
-  - affiliate_student
 
 # Exclude from processing.
 # The following items will not be processed, by default.
