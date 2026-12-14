@@ -27,6 +27,12 @@ permalink: /team/
 {% include team-list.md members=ug_students %}
 {% endif %}
 
+{% assign affiliate_students = site.team | where: "membership", "affiliate_student" | where: "current", true | sort: 'sort_name' %}
+{% if affiliate_students.size > 0 %}
+## Affiliated Students
+{% include team-list.md members=affiliate_students %}
+{% endif %}
+
 ## Faculty
 ### Director
 {% assign mattr = site.team | where: "membership", "faculty" | where: "name", "Matt Revelle" %}
@@ -53,7 +59,6 @@ Charlie Murphy directs the [FORGE Lab](https://www.cs.montana.edu/users/murphy/f
 ## Research Affiliates
 {% include team-list.md members=affiliates %}
 {% endif %}
-
 
 {% assign alumni = site.team | where: "current", false | sort: 'sort_name' %}
 {% if alumni.size > 0 %}

@@ -12,6 +12,8 @@ layout: default
     {% endif %}
     {% if page.bio and page.bio != empty %}
     <p>{{ page.bio }}</p>
+    {% elsif content and content != empty %}
+    <div class="profile-bio">{{ content }}</div>
     {% endif %}
   </div>
 
